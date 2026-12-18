@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.npz binary
+*.png binary
+*.jpg binary
+# Preserve the exact bytes covered by checksums.json.
+results/** -text

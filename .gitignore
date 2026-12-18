@@ -1,0 +1,8 @@
+raw/
+__pycache__/
+.ruff_cache/
+.venv*/
+*.zarr/
+*.pyc
+results/*_points.npz
+example-output/
